@@ -2,8 +2,38 @@
   "product": "flywaydesktop",
   "productName": "Redgate Flyway Desktop",
   "source": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes",
-  "generated": "2026-11-13",
+  "generated": "2026-12-04",
   "versions": [
+    {
+      "version": "9.12.3",
+      "date": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.3-04December2026"
+    },
+    {
+      "version": "9.12.2",
+      "date": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.2-03December2026"
+    },
+    {
+      "version": "9.12.1",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.1-02December2026"
+    },
+    {
+      "version": "9.12.0",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.0-30November2026"
+    },
+    {
+      "version": "9.11.7",
+      "date": "2026-11-24",
+      "dateDisplay": "24 Nov 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.11.7-24November2026"
+    },
     {
       "version": "9.11.6",
       "date": "2026-11-12",
@@ -408,6 +438,106 @@
     }
   ],
   "entries": [
+    {
+      "id": "9.12.3::choosing-microsoft-entra-id-default-authentication-in-the-co",
+      "version": "9.12.3",
+      "date": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "category": "improvement",
+      "text": "Choosing ‘Microsoft Entra ID Default’ authentication in the connection dialog and environment editor now explains that you need to run az login first, with a link to setup docs",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.3-04December2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.3::connecting-with-microsoft-entra-id-universal-with-mfa-in-the",
+      "version": "9.12.3",
+      "date": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "category": "improvement",
+      "text": "Connecting with ‘Microsoft Entra ID Universal with MFA’ in the connection dialog and environment editor now explains that it needs an app registration, links to a setup guide and shows the expected format of the Tenant ID and Client ID",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.3-04December2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.2::publishing-results-to-flyway-insights-now-uses-your-flyway-d",
+      "version": "9.12.2",
+      "date": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "category": "improvement",
+      "text": "Publishing results to Flyway Insights now uses your Flyway Desktop sign-in, so you no longer need to add an email and personal access token to ‘flyway.toml’",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.2-03December2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.2::you-ll-need-to-sign-in-to-flyway-desktop-again-once-after-up",
+      "version": "9.12.2",
+      "date": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "category": "change",
+      "text": "You’ll need to sign in to Flyway Desktop again, once, after upgrading to this version or later. This is because of a change to how Flyway Desktop signs in, needed to improve how it works with Flyway Insights",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.2-03December2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.1::sql-server-authentication-options-now-use-microsoft-s-curren",
+      "version": "9.12.1",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "category": "improvement",
+      "text": "SQL Server authentication options now use Microsoft’s current name, Microsoft Entra ID, instead of Azure Active Directory",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.1-02December2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.0::community-edition-now-has-a-give-feedback-link-next-to-the-p",
+      "version": "9.12.0",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "category": "improvement",
+      "text": "Community edition now has a ‘Give feedback’ link next to the Preview label in the header, which opens the feedback survey even when the navigation drawer is hidden",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.0-30November2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.0::fabric-sql-database-support-is-now-available-in-public-previ",
+      "version": "9.12.0",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "category": "feature",
+      "text": "Fabric SQL Database support is now available in public preview",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.0-30November2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.12.0::sql-server-connections-can-now-use-azure-active-directory-de",
+      "version": "9.12.0",
+      "date": "2026-11-30",
+      "dateDisplay": "30 Nov 2026",
+      "category": "feature",
+      "text": "SQL Server connections can now use ‘Azure Active Directory Default’ authentication, which signs in with your existing Azure sign-in, such as from az login or a managed identity, without a tenant ID or client ID",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.0-30November2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.11.7::the-development-environment-s-schemas-are-now-saved-to-flywa",
+      "version": "9.11.7",
+      "date": "2026-11-24",
+      "dateDisplay": "24 Nov 2026",
+      "category": "change",
+      "text": "The development environment’s schemas are now saved to flyway.toml as schemaModelSchemas, so the Flyway CLI compares the schema model correctly against a target database when the schemas do not match",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.11.7-24November2026",
+      "status": "curated"
+    },
+    {
+      "id": "9.11.7::the-diagrams-on-the-choose-deployment-method-screen-now-use-",
+      "version": "9.11.7",
+      "date": "2026-11-24",
+      "dateDisplay": "24 Nov 2026",
+      "category": "improvement",
+      "text": "The diagrams on the ‘Choose deployment method’ screen now use real text, so screen readers can read them and they scale with text size",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.11.7-24November2026",
+      "status": "curated"
+    },
     {
       "id": "9.11.6::on-macos-when-test-connection-fails-with-no-route-to-host-fl",
       "version": "9.11.6",
