@@ -2,8 +2,14 @@
   "product": "flyway",
   "productName": "Redgate Flyway Engine",
   "source": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine",
-  "generated": "2026-11-19",
+  "generated": "2026-12-11",
   "versions": [
+    {
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)"
+    },
     {
       "version": "13.13.0",
       "date": "2026-11-19",
@@ -420,6 +426,94 @@
     }
   ],
   "entries": [
+    {
+      "id": "13.14.0::flyway-insights-now-records-repair-results-when-publishresul",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "Flyway Insights now records repair results when publishResult is enabled",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::flyway-insights-now-records-undo-results-when-publishresult-",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "Flyway Insights now records undo results when publishResult is enabled",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::flyway-no-longer-ships-with-azure-monitor-libraries-telemetr",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Flyway no longer ships with Azure Monitor libraries; telemetry is sent with a smaller built-in client",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::migrations-below-the-baseline-that-are-skipped-by-shouldexec",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Migrations below the baseline that are skipped by `shouldExecute` are now shown as Below Baseline instead of Ignored, because they will never run",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::publishing-results-to-flyway-insights-publishresult-now-requ",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Publishing results to Flyway Insights (publishResult) now requires a Flyway Enterprise licence. Other editions show a warning and skip publishing",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": "enterprise"
+    },
+    {
+      "id": "13.14.0::the-maven-and-gradle-plugins-no-longer-include-flyway-propri",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "The `Maven` and `Gradle` plugins no longer include `flyway-proprietary`. To keep using Enterprise features, add `flyway-proprietary` to the plugin's dependencies",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::the-flyway-insights-pipeline-id-can-now-be-set-as-publish-pi",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "The Flyway Insights pipeline ID can now be set as `publish.pipelineId`",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::when-both-an-email-and-a-personal-access-token-are-configure",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "When both an email and a personal access token are configured, Flyway now uses them to publish results instead of the Flyway Desktop sign-in, so results are attributed to the configured account",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
     {
       "id": "13.13.0::the-redgate-licensing-permit-environment-variable-is-depreca",
       "version": "13.13.0",
