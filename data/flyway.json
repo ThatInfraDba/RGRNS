@@ -2,8 +2,20 @@
   "product": "flyway",
   "productName": "Redgate Flyway Engine",
   "source": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine",
-  "generated": "2026-11-19",
+  "generated": "2026-12-17",
   "versions": [
+    {
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)"
+    },
+    {
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)"
+    },
     {
       "version": "13.13.0",
       "date": "2026-11-19",
@@ -420,6 +432,226 @@
     }
   ],
   "entries": [
+    {
+      "id": "13.15.0::check-drift-can-check-every-environment-in-an-environment-gr",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "`check -drift` can check every environment in an environment group (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::deploy-can-deploy-to-every-environment-in-an-environment-gro",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "`deploy` can deploy to every environment in an environment group (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::info-can-show-every-environment-in-an-environment-group-prev",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "`info` can show every environment in an environment group (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::migrate-can-migrate-every-environment-in-an-environment-grou",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "`migrate` can migrate every environment in an environment group (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::events-published-to-flyway-insights-now-include-the-installe",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "change",
+      "text": "Events published to Flyway Insights now include the installedBy setting, so Insights can show who ran each operation",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::flyway-now-supports-environment-groups-so-you-can-run-a-comm",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "Flyway now supports `environment groups`, so you can run a command against several environments at once (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::new-publish-includeschemadetails-setting-publishes-drift-res",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "New `publish.includeSchemaDetails` setting publishes drift results to Flyway Insights without object names or definitions when set to `false`",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::the-check-code-json-output-now-lists-the-rules-that-passed-i",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "The check -code JSON output now lists the rules that passed in passedRules",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::the-new-aggregate-command-combines-the-drift-and-migrate-rep",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "The new `aggregate` command combines the drift and migrate reports of an environment group into one report, showing which drift and migrations the environments share (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::the-new-aggregationbucket-setting-sets-the-folder-where-each",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "The new `aggregationBucket` setting sets the folder where each environment in a group run writes its report (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::the-new-check-risk-flag-uses-an-ai-model-to-assess-the-risk-",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "The new `check -risk` flag uses an AI model to assess the risk of your pending migrations before you deploy them, and reports it in a new Risk report tab in the check report (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.15.0::the-new-riskmetadata-command-collects-catalog-metadata-such-",
+      "version": "13.15.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "category": "feature",
+      "text": "The new `riskMetadata` command collects catalog metadata, such as approximate table sizes, into a file that `check -risk` uses to judge the impact on your real database (Preview)",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.15.0(2026-12-16)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::flyway-insights-now-records-repair-results-when-publishresul",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "Flyway Insights now records repair results when publishResult is enabled",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::flyway-insights-now-records-undo-results-when-publishresult-",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "Flyway Insights now records undo results when publishResult is enabled",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::flyway-no-longer-ships-with-azure-monitor-libraries-telemetr",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Flyway no longer ships with Azure Monitor libraries; telemetry is sent with a smaller built-in client",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::migrations-below-the-baseline-that-are-skipped-by-shouldexec",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Migrations below the baseline that are skipped by `shouldExecute` are now shown as Below Baseline instead of Ignored, because they will never run",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::publishing-results-to-flyway-insights-publishresult-now-requ",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "Publishing results to Flyway Insights (publishResult) now requires a Flyway Enterprise licence. Other editions show a warning and skip publishing",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": "enterprise"
+    },
+    {
+      "id": "13.14.0::the-maven-and-gradle-plugins-no-longer-include-flyway-propri",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "The `Maven` and `Gradle` plugins no longer include `flyway-proprietary`. To keep using Enterprise features, add `flyway-proprietary` to the plugin's dependencies",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::the-flyway-insights-pipeline-id-can-now-be-set-as-publish-pi",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "The Flyway Insights pipeline ID can now be set as `publish.pipelineId`",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
+    {
+      "id": "13.14.0::when-both-an-email-and-a-personal-access-token-are-configure",
+      "version": "13.14.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "change",
+      "text": "When both an email and a personal access token are configured, Flyway now uses them to publish results instead of the Flyway Desktop sign-in, so results are attributed to the configured account",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/release-notes-for-flyway-engine#ReleaseNotesforFlywayEngine-Flyway13.14.0(2026-12-10)",
+      "status": "curated",
+      "edition": ""
+    },
     {
       "id": "13.13.0::the-redgate-licensing-permit-environment-variable-is-depreca",
       "version": "13.13.0",
