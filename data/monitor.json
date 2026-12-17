@@ -2,8 +2,32 @@
   "product": "monitor",
   "productName": "Redgate Monitor",
   "source": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html",
-  "generated": "2026-11-19",
+  "generated": "2026-12-17",
   "versions": [
+    {
+      "version": "14.45.0",
+      "date": "2026-12-16",
+      "dateDisplay": "16 Dec 2026",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.45.0-December16,2026"
+    },
+    {
+      "version": "14.44.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.44.0-December10,2026"
+    },
+    {
+      "version": "14.43.0",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.43.0-December2,2026"
+    },
+    {
+      "version": "14.42.0",
+      "date": "2026-11-25",
+      "dateDisplay": "25 Nov 2026",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.42.0-November25,2026"
+    },
     {
       "version": "14.41.0",
       "date": "2026-11-19",
@@ -924,6 +948,105 @@
     }
   ],
   "entries": [
+    {
+      "id": "14.44.0::the-blocking-process-alert-can-now-measure-how-long-a-proces",
+      "version": "14.44.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "The Blocking process alert can now measure how long a process has been blocking other processes, instead of the total time all blocked processes have waited. Enable it with Use elapsed blocking time on the alert configuration page.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.44.0-December10,2026",
+      "status": "curated",
+      "platforms": [
+        "sqlserver",
+        "postgresql"
+      ],
+      "edition": ""
+    },
+    {
+      "id": "14.44.0::the-blocking-process-alert-now-also-covers-postgresql-sessio",
+      "version": "14.44.0",
+      "date": "2026-12-10",
+      "dateDisplay": "10 Dec 2026",
+      "category": "feature",
+      "text": "The Blocking process alert now also covers PostgreSQL sessions and prepared transactions. PostgreSQL instances inherit the alert settings of All servers and their group; settings made for an individual SQL Server instance do not apply.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.44.0-December10,2026",
+      "status": "curated",
+      "platforms": [
+        "postgresql"
+      ],
+      "edition": ""
+    },
+    {
+      "id": "14.43.0::support-for-postgresql-19-is-now-available",
+      "version": "14.43.0",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "category": "feature",
+      "text": "Support for PostgreSQL 19 added.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.43.0-December2,2026",
+      "status": "curated",
+      "platforms": [
+        "postgresql"
+      ],
+      "edition": ""
+    },
+    {
+      "id": "14.43.0::the-get-queries-per-wait-mcp-tool-now-supports-postgresql-14",
+      "version": "14.43.0",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "category": "feature",
+      "text": "The get_queries_per_wait MCP tool now supports PostgreSQL 14 and later. It returns the queries waiting on a given wait event, or the wait events a given query waited on, using the same samples as the PostgreSQL Waits page.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.43.0-December2,2026",
+      "status": "curated",
+      "platforms": [
+        "postgresql"
+      ],
+      "edition": ""
+    },
+    {
+      "id": "14.43.0::the-get-top-waits-mcp-tool-now-supports-oracle-instances-and",
+      "version": "14.43.0",
+      "date": "2026-12-02",
+      "dateDisplay": "02 Dec 2026",
+      "category": "feature",
+      "text": "The get_top_waits MCP tool now supports Oracle instances and containers. It returns the wait classes and wait events shown in the Oracle wait classes table.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.43.0-December2,2026",
+      "status": "curated",
+      "platforms": [
+        "oracle"
+      ],
+      "edition": ""
+    },
+    {
+      "id": "14.42.0::enterprise-edition-rest-api-v2-is-now-out-of-preview",
+      "version": "14.42.0",
+      "date": "2026-11-25",
+      "dateDisplay": "25 Nov 2026",
+      "category": "feature",
+      "text": "Enterprise edition - REST API v2 is now out of preview.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.42.0-November25,2026",
+      "status": "curated",
+      "platforms": [
+        "all_db"
+      ],
+      "edition": "enterprise"
+    },
+    {
+      "id": "14.42.0::enterprise-edition-the-permissions-page-now-includes-azure-s",
+      "version": "14.42.0",
+      "date": "2026-11-25",
+      "dateDisplay": "25 Nov 2026",
+      "category": "feature",
+      "text": "Enterprise edition - The Permissions page now includes Azure SQL Database servers, databases and users.",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.42.0-November25,2026",
+      "status": "curated",
+      "platforms": [
+        "azuresql"
+      ],
+      "edition": "enterprise"
+    },
     {
       "id": "14.41.0::the-get-top-waits-mcp-tool-now-supports-postgresql-instances",
       "version": "14.41.0",
