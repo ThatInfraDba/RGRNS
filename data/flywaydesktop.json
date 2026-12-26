@@ -2,8 +2,26 @@
   "product": "flywaydesktop",
   "productName": "Redgate Flyway Desktop",
   "source": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes",
-  "generated": "2026-12-17",
+  "generated": "2026-12-26",
   "versions": [
+    {
+      "version": "9.12.8",
+      "date": "2026-12-24",
+      "dateDisplay": "24 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.8-24December2026"
+    },
+    {
+      "version": "9.12.7",
+      "date": "2026-12-22",
+      "dateDisplay": "22 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.7-22December2026"
+    },
+    {
+      "version": "9.12.6",
+      "date": "2026-12-21",
+      "dateDisplay": "21 Dec 2026",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.6-21December2026"
+    },
     {
       "version": "9.12.5",
       "date": "2026-12-10",
@@ -450,6 +468,16 @@
     }
   ],
   "entries": [
+    {
+      "id": "9.12.8::project-settings-can-publish-drift-results-to-flyway-insight",
+      "version": "9.12.8",
+      "date": "2026-12-24",
+      "dateDisplay": "24 Dec 2026",
+      "category": "feature",
+      "text": "Project settings can publish drift results to Flyway Insights without object names or definitions, for teams that don’t want their schema stored in Flyway Insights",
+      "link": "https://documentation.red-gate.com/flyway/release-notes-and-older-versions/flyway-desktop-9-release-notes#FlywayDesktop9releasenotes-9.12.8-24December2026",
+      "status": "curated"
+    },
     {
       "id": "9.12.4::the-database-type-list-on-the-new-project-page-now-shows-sql",
       "version": "9.12.4",
