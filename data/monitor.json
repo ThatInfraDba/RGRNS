@@ -2,8 +2,14 @@
   "product": "monitor",
   "productName": "Redgate Monitor",
   "source": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html",
-  "generated": "2026-12-17",
+  "generated": "2026-12-26",
   "versions": [
+    {
+      "version": "14.45.1",
+      "date": "2026-12-18",
+      "dateDisplay": "18 Dec 2026",
+      "link": "https://documentation.red-gate.com/monitor/redgate-monitor-14-1+-release-notes-317489801.html#RedgateMonitor14.1+ReleaseNotes-Version14.45.1-December18,2026"
+    },
     {
       "version": "14.45.0",
       "date": "2026-12-16",
